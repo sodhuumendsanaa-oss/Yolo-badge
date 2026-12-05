@@ -1,2 +1,2 @@
-# Yolo-badge
+Yolo-badge
 
